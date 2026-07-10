@@ -8,7 +8,7 @@
 Este projeto calcula seu **IMC** ao receber seu **peso(kg)** e sua **altura(m)** através de um formulário HTML. Ele também retorna a **faixa de IMC** que você se encontra, com um feedback visual de cores:
 - **Abaixo do peso**: ${\textsf{\color{blue}Azul}}$
 - **Peso normal**: ${\textsf{\color{green}Verde}}$
-- **Sobrepeso**: ${\textsf{\color{yellow}Amarelo}}$
+- **Sobrepeso**: ${\textsf{\color{orange}laranja}}$
 - **Obesidade**: ${\textsf{\color{red}Vermelho}}$
 
 A fórmula utilizada para o calculo de IMC é ```peso / (altura^2)```
