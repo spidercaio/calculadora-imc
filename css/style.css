@@ -37,16 +37,20 @@ h1 {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 1rem;
     width: 17.7rem;
     height: 13rem;
+}
+
+label {
+    font-size: 1rem;
+    font-weight: bold;
 }
 
 input {
     width: 100%;
     height: 2.7rem;
+    margin: 0.3rem 0 0.8rem 0;
     padding: 0.5rem;
-    margin-top: 0.7rem;
     font-size: 0.9rem;
     border-radius: 0.3rem;
     border: none;
@@ -105,6 +109,11 @@ input:focus {
     .conteudo {
         height: 32rem;
     }
+
+    label {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
 
     input {
         height: 3.2rem;
